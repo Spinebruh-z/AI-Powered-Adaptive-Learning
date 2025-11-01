@@ -1,0 +1,43 @@
+# Virtual Environment
+cbtmcq/
+venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Streamlit
+.streamlit/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.local
+
+# Test files
+test_*.py
+*_test.py
+
+# Data files
+*.db
+*.sqlite
+
+# Logs
+*.log
+
+# PDF outputs
+generated_reports/*.pdf
