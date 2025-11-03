@@ -1,6 +1,7 @@
 # 🎓 AI-Powered Adaptive Math Learning App
 
 An **intelligent, adaptive learning application** for children aged 5-10 to practice and master math skills. The app uses **Google's Gemini AI** to generate unique, age-appropriate questions and dynamically adapts difficulty based on real-time student performance and speed.
+Demo Link: https://math-learner.streamlit.app/
 
 ## ✨ Key Features
 
